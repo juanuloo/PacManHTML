@@ -1,0 +1,41 @@
+#dots,
+#map,
+#player {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+#dots {
+    z-index: 1;
+}
+
+#map {
+    z-index: 0;
+
+    transform-origin: top left;
+
+    image-rendering: pixelated;
+}
+
+#player {
+    z-index: 2;
+
+    width: 13px;
+    height: 13px;
+}
+
+#sprite {
+    width: 13px;
+    height: 13px;
+
+    object-fit: contain;
+    display: block;
+
+    background-image: url(../sprites/sprites2.png);
+    background-repeat: no-repeat;
+
+    transform-origin: top left;
+
+    image-rendering: pixelated;
+}
